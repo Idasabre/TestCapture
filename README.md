@@ -59,8 +59,7 @@ TestCapture/
 ├── ManageScreenshotsDialog.cs  # Checkbox batch delete/reorder, rename sheet, edit desc, retake, renumber
 ├── TestCapture.csproj          # Project file (net8.0-windows, self-contained publish)
 ├── nuget.config                # NuGet package source
-├── README.md                   # QE user documentation
-└── README-Developer.md         # This file
+├── README.md                   # This file
 ```
 
 ---
