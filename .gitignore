@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+bin/
+obj/
+publish/
+
+# Rider
+.idea/
+
+# Logs
+*.log
